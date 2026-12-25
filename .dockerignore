@@ -1,0 +1,14 @@
+.git
+.consult
+.svelte-kit
+build
+coverage
+data
+node_modules
+docs
+*.tar
+*.tar.gz
+*.log
+.env
+.env.*
+screenshots

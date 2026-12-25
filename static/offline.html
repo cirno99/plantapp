@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>离线 · 花间</title>
+		<style>
+			:root {
+				color-scheme: light;
+				font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+			}
+			body {
+				margin: 0;
+				min-height: 100vh;
+				display: grid;
+				place-items: center;
+				background: radial-gradient(circle at 70% 10%, #fdf3d7, transparent 42%),
+					linear-gradient(160deg, #fbf8f1, #f1f6ee);
+				color: #2d3a2f;
+				padding: 1.5rem;
+			}
+			.card {
+				max-width: 26rem;
+				text-align: center;
+				background: rgba(255, 253, 247, 0.92);
+				border: 1px solid rgba(88, 110, 78, 0.14);
+				border-radius: 28px;
+				padding: 2rem 1.5rem;
+				box-shadow: 0 24px 60px -24px rgba(45, 65, 45, 0.42);
+			}
+			h1 {
+				font-size: 1.5rem;
+				margin: 0.8rem 0 0.5rem;
+			}
+			p {
+				font-size: 0.9rem;
+				line-height: 1.7;
+				color: #5c6a5d;
+				margin: 0;
+			}
+			a {
+				display: inline-flex;
+				margin-top: 1.2rem;
+				padding: 0.65rem 1.3rem;
+				border-radius: 999px;
+				background: #46713d;
+				color: #fffdf6;
+				text-decoration: none;
+				font-weight: 600;
+				font-size: 0.9rem;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="card">
+			<svg viewBox="0 0 120 120" width="96" height="96" aria-hidden="true">
+				<circle cx="60" cy="60" r="56" fill="#e3efdd" />
+				<path d="M60 98V54" stroke="#46713d" stroke-width="5" stroke-linecap="round" />
+				<path d="M60 58c0-18-12-29-30-31 0 18 12 29 30 31Z" fill="#7da76b" />
+				<path d="M62 50c0-15 10-24 25-26 0 15-10 24-25 26Z" fill="#a2c394" />
+				<circle cx="60" cy="36" r="10" fill="#e38b97" />
+				<circle cx="60" cy="36" r="4" fill="#f5cf6b" />
+			</svg>
+			<h1>花园暂时联系不上了</h1>
+			<p>
+				当前处于离线状态。花间会继续在你的本地服务器上生长，等网络恢复后再回来看看吧。
+				如果你之前打开过花园，返回上一页仍然可以查看上次的画面。
+			</p>
+			<a href="/">重新连接</a>
+		</div>
+	</body>
+</html>

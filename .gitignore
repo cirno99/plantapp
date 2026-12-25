@@ -1,0 +1,29 @@
+node_modules
+
+# Output
+/build
+/.svelte-kit
+/dist
+/coverage
+
+# Runtime data
+/data
+/.env
+!/env.example
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Image export
+/*.tar
+/*.tar.gz
+
+# PPBC 参考图（仅本地校对形态使用，版权归原作者）
+/.consult/ppbc-refs/

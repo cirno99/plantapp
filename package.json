@@ -1,0 +1,49 @@
+{
+	"name": "plantapp",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"start": "node build",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"data": "node scripts/build-plants.mjs",
+		"refs": "node scripts/fetch-ppbc-refs.mjs",
+		"icons": "node scripts/build-icons.mjs",
+		"test": "vitest run",
+		"build:image": "bash scripts/build-image.sh",
+		"deploy": "bash scripts/deploy-server.sh",
+		"test:watch": "vitest"
+	},
+	"devDependencies": {
+		"@fontsource-variable/fraunces": "^5.3.2",
+		"@sveltejs/adapter-node": "^6.0.8",
+		"@sveltejs/kit": "^3.7.0",
+		"@sveltejs/ts-content-mapper": "^0.2.2",
+		"@sveltejs/vite-plugin-svelte": "^7.4.0",
+		"@tailwindcss/vite": "^4.3.5",
+		"@types/better-sqlite3": "^9.6.0",
+		"@types/node": "^26.6.12",
+		"@vite-pwa/sveltekit": "^2.0.6",
+		"magicast": "^0.5.5",
+		"sharp": "^0.35.6",
+		"svelte": "^5.63.0",
+		"svelte-check": "^4.8.2",
+		"tailwindcss": "^4.3.5",
+		"typescript": "^7.1.2",
+		"vite": "^8.4.6",
+		"vitest": "^5.1.2"
+	},
+	"dependencies": {
+		"better-sqlite3": "^13.2.0",
+		"drizzle-orm": "^0.45.4"
+	}
+}
